@@ -1,1 +1,1 @@
-# GeoSurveyTeach
+# SurveyEdu
